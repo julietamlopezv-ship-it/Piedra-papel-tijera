@@ -1,0 +1,94 @@
+body {
+  font-family: "Montserrat Alternates", sans-serif;
+  background-image: url(img/moonlab.jpg);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #fff;
+  border-radius: 50%;
+  padding: 20px;
+  box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+  width: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+h1 {
+  margin-bottom: 1px;
+  color: #333;
+  font-family: "Montserrat Alternates", sans-serif;
+  font-size: 250%;
+  font-weight: bold;
+}
+
+h2 {
+  margin-top: 1px;
+  margin-bottom: 5px;
+  color: #2d339d;
+  font-family: "Montserrat Alternates", sans-serif;
+  font-size: 200%;
+}
+
+.choices {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+  gap: 25px;
+}
+
+.choice {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: bold;
+  color: #fff;
+  padding: 25px 35px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  background: #5a8eff;
+  border-color: #1375ff;
+  transition: transform 0.2s, background-image 0.3s;
+}
+
+.choice:hover {
+  background: #1375ff;
+  transform: scale(1.1);
+}
+
+.result {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.scoreboard {
+  font-family: "Montserrat Alternates", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  gap: 15px;
+  font-size: 16px;
+}
+
+#reiniciar {
+  font-family: "Montserrat Alternates", sans-serif;
+  padding: 20px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #2d339d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-image 0.3s;
+}
+
+#reiniciar:hover {
+  background: #292b70;
+}
